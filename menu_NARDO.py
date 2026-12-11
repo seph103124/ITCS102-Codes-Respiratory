@@ -98,11 +98,12 @@ print("The sum of ",a, "modulus ",b, "is ", op)
 
 print("Money to Deposit --> ", money)
 
+def act6():
 name = input("What is your name ? --> ")
-
 print("Hi, ", name, ", how are your doing ? ")
 
 
+def act7():
 total = 0
 
 n1 = eval(input("Enter a number --> "))
@@ -134,9 +135,9 @@ total -= n2
 n2 = eval(input("Enter a number --> "))
 total *= n2
 
-print("The sumis ", total)
+print("The sum is ", total)
 
-
+def act8():
 hobbies = " " #blank string 
 
 h = input("What are your hobbies --> ")
