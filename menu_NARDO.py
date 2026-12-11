@@ -155,6 +155,85 @@ hobbies += h + ", "
 print("So, my hobbies are", hobbies)
 
 
+def act9():
+x = 5
+y = 5
 
+text1 = "sample"
+text2 = "Sample"
+
+#1
+print( x > y )
+#2
+print( x < y )
+#3
+print( x >= y )
+#4
+print( x <= y )
+#5
+print( x == y )
+#6
+print( text1 == text2 )
+#7
+print( text1 != text2 )
+
+def act10():
+a = 10 
+b = 6
+c = 4
+
+print ( a > b or c < a )
+
+print ( a > b or c < a and c == a )
+print (c < a or c == b)
+print ( c == a )
+
+print ( not ( a > b or c < a and c == b ))
+
+def act11():
+username = 'user1'
+password = 'araykopo23'
+
+u = input('input Username ---> ')
+p = input('input Password ---> ')
+
+if username == u and p == password :
+	print("ACCESS GRANTED")
+else :
+	print("ACCESS DENIED")
+
+def act12():
+import getpass
+
+username = 'user1'
+password = 'araykopo23'
+
+u = input('input Username ---> ')
+p = getpass.getpass('input Password ---> ')
+
+if username == u and p == password :
+	print("ACCESS GRANTED")
+else :
+	print("ACCESS DENIED")
+
+def act13():
+age = int(input("input AGE ---> "))
+
+if age >= 1 and age <= 5:
+	print("INFANT")
+elif age >= 6 and age <= 12:
+	print("KID")
+elif age >= 13 and age <= 19:
+	print("TEENAGER")
+elif age >= 20 and age <= 29:
+	print("EARLY ADULTHOOD")
+elif age >= 30 and age <= 45:
+	print("ADULT")
+elif age >= 46 and age <= 59:
+	print("ADVAENCE ADULTHOOD")
+elif age >= 60 and age <= 150:
+	print("SENIOR")
+else:
+	print("INVALID")
 
 
