@@ -11,11 +11,28 @@ print(f"Hello {name}! \nWhat do you want or need for today?\n")
 
 
 def act1():
-    for _ in range(10):
-        print("Joseph A. Nardo")
-    print()
-    for _ in range(10):
-        print("Bachelor of Science in Information Technology")
+    Joseph A. Nardo
+Joseph A. Nardo
+Joseph A. Nardo
+Joseph A. Nardo
+Joseph A. Nardo
+Joseph A. Nardo
+Joseph A. Nardo
+Joseph A. Nardo
+Joseph A. Nardo
+Joseph A. Nardo
+
+Bachelor of Science in Information Technology
+Bachelor of Science in Information Technology
+Bachelor of Science in Information Technology
+Bachelor of Science in Information Technology
+Bachelor of Science in Information Technology
+Bachelor of Science in Information Technology
+Bachelor of Science in Information Technology
+Bachelor of Science in Information Technology
+Bachelor of Science in Information Technology
+Bachelor of Science in Information Technology
+
 
 
 def act2():
