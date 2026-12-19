@@ -11,27 +11,7 @@ print(f"Hello {name}! \nWhat do you want or need for today?\n")
 
 
 def act1():
-    Joseph A. Nardo
-Joseph A. Nardo
-Joseph A. Nardo
-Joseph A. Nardo
-Joseph A. Nardo
-Joseph A. Nardo
-Joseph A. Nardo
-Joseph A. Nardo
-Joseph A. Nardo
-Joseph A. Nardo
-
-Bachelor of Science in Information Technology
-Bachelor of Science in Information Technology
-Bachelor of Science in Information Technology
-Bachelor of Science in Information Technology
-Bachelor of Science in Information Technology
-Bachelor of Science in Information Technology
-Bachelor of Science in Information Technology
-Bachelor of Science in Information Technology
-Bachelor of Science in Information Technology
-Bachelor of Science in Information Technology
+    print("Joseph A. Nardo\nJoseph A. Nardo\nJoseph A. Nardo\nJoseph A. Nardo\nJoseph A. Nardo\nJoseph A. Nardo\nJoseph A. Nardo\nJoseph A. Nardo\nJoseph A. Nardo\nJoseph A. Nardo\nBachelor of Science in Information Technology\nBachelor of Science in Information Technology\nBachelor of Science in Information Technology\nBachelor of Science in Information Technology\nBachelor of Science in Information Technology\nBachelor of Science in Information Technology\nBachelor of Science in Information Technology\nBachelor of Science in Information Technology\nBachelor of Science in Information Technology\nBachelor of Science in Information Technology")
 
 
 
